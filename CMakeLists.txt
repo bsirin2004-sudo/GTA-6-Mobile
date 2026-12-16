@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(boraemu C)
+add_library(boraemu SHARED boraemu.c)
+set_target_properties(boraemu PROPERTIES C_VISIBILITY_PRESET hidden)
+target_compile_options(boraemu PRIVATE -Wall -Wextra)
+target_link_options(boraemu PRIVATE -Wl,-z,max-page-size=16384)

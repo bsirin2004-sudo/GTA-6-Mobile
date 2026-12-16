@@ -1,0 +1,1 @@
+Local checks: shell syntax PASS; Python syntax PASS; YAML parse PASS; synthetic manifest branding test PASS; synthetic payload verification positive/negative PASS; libboraemu.so ELF AArch64 confirmed. Full upstream APK download failed in this environment; real APK build, install, runtime and GTA VI compatibility are NOT tested.
